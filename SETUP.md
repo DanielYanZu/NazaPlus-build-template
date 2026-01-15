@@ -77,6 +77,22 @@ NazaPlus-build-template/
 3. **触发构建**: 通过 GitHub Actions 在云端编译多平台安装包
 4. **下载产物**: 构建完成后从 Releases 页面下载
 
+## 📱 平台支持
+
+### macOS 版本兼容性
+
+**最低支持版本：macOS 11.0 (Big Sur)**
+
+由于 Rust 工具链限制,实际编译出的应用支持 macOS 11.0+,覆盖 95%+ 的用户设备。
+
+**详细配置说明**：请查看 [MACOS_SUPPORT.md](MACOS_SUPPORT.md)
+
+### 其他平台
+
+- **Windows**: 支持 Windows 10+ (x64 和 ARM64)
+- **Linux**: 支持主流发行版 (x64 和 ARM64)
+
+
 ## 🔧 自定义模板
 
 您可以根据需要修改模板:
